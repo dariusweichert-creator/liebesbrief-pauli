@@ -1,0 +1,222 @@
+<html>
+    <head>
+        <title>Liebesbrief</title>
+
+        <link href="https://fonts.googleapis.com/css2?family=Great+Vibes&display=swap" rel="stylesheet">
+
+        <style>
+            body { 
+                background-color: antiquewhite;
+                min-height: 100vh; 
+                display: flex;
+                flex-direction: column;
+                margin: 0;
+            }
+
+            .section {
+                position: relative;
+                background: #ffffff;
+                padding: 40px 20px;
+            }
+
+            .box1 {
+                width: 100%; 
+                height: 70px;
+                background-color: rgb(182, 92, 107); 
+
+                mask: radial-gradient(30px at bottom, #0000 calc(100% - 1px), #000) 50%/55.5px 100%;
+            }
+
+            .box2 {
+                width: 100%; 
+                height: 70px;
+                background-color: rgb(182, 92, 107); 
+                margin-top: auto;
+
+                mask: radial-gradient(30px at top, #0000 calc(100% - 1px), #000) 50%/55.5px 100%;
+            }
+
+            .vorschau {
+                margin-top: 0;
+                padding: 18px 35px; 
+                font-size: 22px; 
+                background-color: rgb(182, 92, 107); 
+                color: white; 
+                border: none;
+                border-radius: 12px; 
+                cursor: pointer; 
+                transition: 0.3s;
+            }
+
+            .vorschau:hover {
+                background-color: rgb(145, 65, 80); 
+                transform: scale(1.05);
+            }
+
+            #steckbrief {
+                background-color: white; 
+                max-width: 850px; 
+                margin: 40px auto; 
+                padding: 30px; 
+                border: 3px solid rgb(182, 92, 107);
+                border-radius: 20px;
+                box-shadow: 0 5px 15px rgba(0,0,0,0.12);
+            }
+
+            #steckbrief p {
+                line-height: 1.7;
+                color: #49363a;
+            }
+
+            #startbereich {
+                display: flex;
+                justify-content: center;
+                align-items: center;
+                gap: 25px;
+            }
+
+            .herz {
+                width: 400px;
+                height: auto; 
+                transform: translateY(-12px)
+            }
+
+            .unterschrift {
+                text-align: right; 
+                font-family: 'Great Vibes', cursive; 
+                font-size: 38px; 
+                color: #b65c6b;
+                margin-top: 45px;
+                margin-right: 25px;
+            }
+
+            #steckbrief {
+                position: relative;
+            }
+
+            .rose {
+                position: absolute; 
+                font-size: 32px;
+            }
+
+            .oben-links {
+                top: 10px;
+                left: 12px;
+            }
+
+            .oben-rechts {
+                top: 10px; 
+                right: 12px;
+            }
+
+            .unten-links {
+                bottom: 10px; 
+                left: 12px; 
+            }
+
+            .unten-rechts {
+                bottom: 10px;
+                right: 12px;
+            }
+
+        @media (max-width: 700px) {
+            h1 {
+                font-size: 45px !important;
+            }
+
+            #startbereich {
+                flex-direction: column;
+                gap: 5px;
+            }
+
+            .herz {
+                width: 180px;
+                transform: none;
+            }
+
+            .vorschau {
+                font-size: 20px;
+                margin: 15px 0;
+            }
+
+            #steckbrief {
+                margin: 20px 12px;
+                padding: 35px 20px;
+            }
+
+            #steckbrief p {
+                font-size: 19px !important;
+            }
+
+            .unterschrift {
+                font-size: 34px;
+                margin-right: 5px;
+            }
+        }
+
+        </style>
+    </head>
+    
+    <body>
+        <div class="box1"></div>
+
+        <center>
+            <h1 style="font-size: 80px;">
+                Für Pauli❤️
+            </h1>
+
+            <div id="startbereich">
+                <img src="pinkes_herz.png" class="herz">
+            
+                <button class="vorschau" onclick="steckbriefAnzeigen()">
+                Öffne mich :) 
+                </button>
+
+                <img src="pinkes_herz.png" class="herz">
+            </div>
+
+            <div id="steckbrief" style="display: none;">
+
+                <span class="rose oben-links">🌹</span>
+                <span class="rose oben-rechts">🌹</span>
+                <span class="rose unten-links">🌹</span>
+                <span class="rose unten-rechts">🌹</span>
+
+                <h1>
+                    😘😘😘
+                </h1>
+
+                <p style="font-size: 25px;">
+                    Halli Hallo Pauline! 
+                    <br>
+                    Ich hoffe dir geht es gut! 
+                    <br>
+                    Ich habe mich gestern Abend an diesen Steckbrief rangesetzt und bin gerade fertig geworden. 
+                    <br>
+                    Ich möchte mit diesem Brief nochmal klar machen was für ein tolles Mädchen du bist! 
+                    <br>
+                    Du verstehst mich in allem, die Nächte mit dir zu schreiben fühlt sich voll schön an, 
+                    <br>
+                    und als du mir gestern die schöne Nachricht geschickt hast ist mein Herz explodiert. 
+                    <br>
+                    Ich dachte für einen Moment wirklich das ich die Feuerwehr rufen musste. 
+                    <br>
+                    Ich habe diesen Brief als kleines langweile/trainings Projekt programmiert und hoffe das er dir gefählt👍🏻
+                </p>
+
+                <p class="unterschrift">
+                    dein Darius ❤️
+                </p>
+            </div>
+
+            <script>
+                function steckbriefAnzeigen() {
+                    document.getElementById("steckbrief").style.display = "block";
+                    document.getElementById("startbereich").style.display = "none";
+                }
+            </script>
+        </center>
+
+        <div class="box2"></div>
+    </body>
+</html>
